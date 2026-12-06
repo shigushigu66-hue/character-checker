@@ -1,123 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <title>Character Checker</title>
-<link rel="stylesheet" href="style.css?v=9">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>キャラ装備所持率チェッカー</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script type="module" src="js/checker.mjs?v=2"></script>
 </head>
-<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
-<body>
-
-
-
-<div id="side-menu" class="side-menu">
-
-        <button id="close-menu">
-        ×
-    </button>
-
-    <div class="menu-user-area">
-
-    <div class="menu-user">
-        UserName
-    </div>
-
-    <button id="change-name-btn">
-        名前変更
-    </button>
-
-</div>
-
-    <a href="index.html">
-        キャラチェッカー
-    </a>
-
-    <a href="equipment.html">
-        装備チェッカー
-    </a>
-
-    <a href="cg.html">
-        CGチェッカー
-    </a>
-
-    <button id="history-btn">
-        更新履歴
-    </button>
-
-</div>
-
-<div id="history-modal" class="history-modal">
-
-    <div class="history-content">
-
-        <div class="history-body">
-        </div>
-
-        <button id="close-history">
-            閉じる
-        </button>
-
-    </div>
-
-</div>
-
-<div id="menu-overlay"></div>
-
-<div class="header">
-    <button id="menu-btn" class="menu-btn">
-☰
-</button>
-    <h1>キャラ所持チェッカー</h1>
-<div class="nav-buttons">
-        <button id="export-btn">
-            PNG出力
-        </button>
-    </div>
-    <button id="reset-btn">
-    リセット
-</button>
-    <button id="export-json-btn">
-    JSON出力
-</button>
-
-<input
-    type="file"
-    id="import-json"
-    accept=".json">
-</div>
-
-<div class="filter-bar">
-
-    <input
-        type="text"
-        id="search-box"
-        placeholder="キャラ名検索">
-
-    <select id="nation-filter">
-        <option value="all">全陣営</option>
-        <option value="神霄帝国">神霄帝国</option>
-        <option value="イズモ">イズモの国</option>
-        <option value="ミスト">ミスト王国</option>
-        <option value="エレン">エレン連邦</option>
-        <option value="聖教会">聖教会</option>
-        <option value="ウトピア">ウトピア</option>
-        <option value="中立">中立</option>
-    </select>
-
-    <select id="ownership-filter">
-    <option value="all">全て</option>
-    <option value="owned">所持のみ</option>
-    <option value="unowned">未所持のみ</option>
-</select>
-
-</div>
-
-<div id="character-grid"></div>
-
-<div id="png-layout" style="display:none;"></div>
-
-<script src="history.js?v=9"></script>
-<script src="app.js?v=9"></script>
-
+<body data-checker="character">
+  <noscript>このチェッカーを使うには JavaScript を有効にしてください。</noscript>
 </body>
 </html>
