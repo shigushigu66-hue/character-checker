@@ -348,5 +348,10 @@
     "id": "Kanthyllis",
     "name": "カンシリス",
     "nation": "聖教会"
+  },
+  {
+    "id": "Selentina",
+    "name": "セレンティナ",
+    "nation": "ミスト"
   }
 ]
